@@ -16,6 +16,9 @@ public class GitHubTestMain {
 		
 		System.out.println("Hello " + name + "!");
 		
+		// This is another change
+		System.out.println("Another change to document");
+		
 		scannerObject.close();
 	}
 
